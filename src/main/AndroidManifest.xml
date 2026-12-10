@@ -13,6 +13,7 @@
         </intent>
     </queries>
     <application android:label="Data Saver"
+        android:icon="@drawable/ic_launcher"
         android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
